@@ -19,7 +19,6 @@ La API cuenta con diferentes rutas combinado con diferentes métodos HTTP, los c
 > > -  identifer (String)
 > > -  password (String)
 > - __Status Code Responses__:
-> - __Status Code Responses__:
 > > -  200: Sesión iniciada con éxito
 > > -  400: Petición mal realizada
 > > -  401: Contraseña incorrecta
